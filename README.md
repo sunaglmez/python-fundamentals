@@ -6,6 +6,7 @@ A structured repository documenting my core Python learning journey, problem-sol
 ## Topics Covered
 - `01-python Introduction`: Variables, data types, conditionals, and loops
 - `02-python Statements`:
+- `03-python `:
 
 ## Goals
 - Build strong programming logic and clean, readable Python code
